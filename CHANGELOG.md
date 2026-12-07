@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.60](https://github.com/ihkaru/cerdas/compare/v0.2.59...v0.2.60) (2026-12-07)
+
+
+### Bug Fixes
+
+* **backend:** prevent Sentry telemetry leaks from testing environment ([f71da3f](https://github.com/ihkaru/cerdas/commit/f71da3f808afd735aa3b924d240e49e9fbc9ea42))
+
 ## [0.2.59](https://github.com/ihkaru/cerdas/compare/v0.2.58...v0.2.59) (2026-11-09)
 
 
