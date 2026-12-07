@@ -34,7 +34,7 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
-        if (class_exists(\Sentry\Laravel\Integration::class)) {
+        if (class_exists(\Sentry\Laravel\Integration::class) && ! app()->environment('testing')) {
             \Sentry\Laravel\Integration::handles($exceptions);
         }
 

@@ -14,7 +14,9 @@ return [
     | Formatted as: https://<public_key>@sre.dvlpid.my.id/cerdas
     |
     */
-    'dsn' => env('SENTRY_LARAVEL_DSN', env('SENTRY_DSN')),
+    'dsn' => env('APP_ENV') === 'testing'
+        ? null
+        : (env('SENTRY_LARAVEL_DSN') ?: env('SENTRY_DSN')),
 
     /*
     |--------------------------------------------------------------------------
